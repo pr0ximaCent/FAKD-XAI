@@ -18,7 +18,7 @@ With student logits $z_s$, teacher logits $z_t$, temperature $T$, and feature ma
 
 $$L_{\text{label}} = \text{CE}(z_s, y)$$
 
-$$L_{\text{teacher answer}} = T^2 \cdot \text{KL}\left(\text{softmax}(z_t/T)\ \|\ \text{softmax}(z_s/T)\right)$$
+$$L_{\text{teacher answer}} = T^2 \cdot \text{KL}\left(\text{softmax}(z_t/T)\ \Vert\ \text{softmax}(z_s/T)\right)$$
 
 $$L_{\text{features}} = \text{MSE}\left(\text{align}(F_s),\ F_t\right)$$
 

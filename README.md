@@ -43,7 +43,7 @@ MRI slice, 224 x 224
 
 The three comparisons are added up:
 
-$$L = (1-\alpha)\,L_{\text{label}} + \alpha\,L_{\text{teacher answer}} + \beta\,L_{\text{features}}$$
+$$L = (1-\alpha)L_{\text{label}} + \alpha L_{\text{teacher answer}} + \beta L_{\text{features}}$$
 
 | Part | What it compares | Weight |
 |---|---|---|
